@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="56" viewBox="0 0 220 56" role="img" aria-label="mail">
+<title>mail</title>
+<defs>
+<style>
+@font-face{font-family:AgMono;font-weight:400;font-style:normal;src:url(data:font/woff2;base64,d09GMgABAAAAAAL4AA4AAAAABdwAAAKkAAEAAQAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbIBwwBmAATBEQCoMUgksBNgIkAw4LDgAEIAWCegcgG44EQJ6DTdkbdh7nmEwWM6toqX73I6jf6/YupcqM/0ZlfOsyoXSLRRNN92iNZJAI+XzQrv4lmdndm5yRA8jqSx1UyWpZUvnfTleXmYun2oBVJFzX0j74oyd4ntF0gOfiBlzc1c5kuk2SWG/ExKmBogToA0gEISEI6LJmi0xSsoqgIQEFAEXkxQdTyDN+GB/ogu1j/VAPbNVguJ5lZBUakC+0DLBmrXGNqAjWaFEua8mU4WEgwCmXo2xBzqPSXSf/ph7ECBBA1ulJUGEgQQ0MMAQMSMJAlwZFCfXadRfgka7G8muLdH1tYDQU+uRS6AGagD5og2fwBaAOSBRFEKjXHXR1FcWZq/VUDTqyts6Ss7bK7sfKkqdk/hnnZP6hsuSxV876c7du8aVPkD00vF47tY+QwFY43elcspOQ+V186Q44bW/jTCE6lEP7wGUOEt8+B/8+p4nO2PDN98rUd9n8QWXJaTtSpW2u/Spyy7ot+PedTZS1MwJi82sL09Pasod7AsN/RAbFuwWUrjWx/uBa2VFZYJ2W4hRi51OWYFzckxbv6mLitgjrJ8fTpvqmpx2xTvI/OXUySTm/N+k49uPDVYeTpC2HvX3DekaUdOaEp/fpRPYw2ifWo7SgJaM8YZuTGPOYNOooFokGIEC63JP6ktbqRX3VcPYe+Ili/4G/gA+3VeULDWPagA4KCBi/jDxCEBkG4poRm0/QIU8ICNDkVyHGxloqMKSuBTgHzyYsI0jpGkImzAJKPJxEmanXf1dx8UuiXn3GDWjXqs0QIYAff6GEdAmyCYl6DejjQ4jXpYvIMQd9vZlBsz4Cu4lP9ro8XZqNEbL16tGrQDPmhnWpNyCAj0CRGQpXMhVUeK+kHarEMUt+5g1qp7BEzyz6fMkASqJmAwAAAA==) format('woff2');}
+
+</style>
+<pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1.3" fill="#000" opacity="0.3"/></pattern>
+</defs>
+<rect width="220" height="56" fill="#080808"/><rect x="0.5" y="0.5" width="219" height="55" fill="none" stroke="#262626"/><path d="M1 10 V1 H10 M210 55 H219 V46" stroke="#e5383b" stroke-width="2" fill="none"/><text x="110.0" y="34.5" font-family="AgMono, 'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace" font-size="16" fill="#ece8e1" text-anchor="middle" letter-spacing="3" xml:space="preserve">mail</text><rect width="220" height="56" fill="url(#scan)" pointer-events="none"/>
+</svg>

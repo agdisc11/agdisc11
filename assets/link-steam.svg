@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="56" viewBox="0 0 220 56" role="img" aria-label="steam">
+<title>steam</title>
+<defs>
+<style>
+@font-face{font-family:AgMono;font-weight:400;font-style:normal;src:url(data:font/woff2;base64,d09GMgABAAAAAAO8AA4AAAAABrwAAANpAAEAAQAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbIBwwBmAAVBEQCoRshAYBNgIkAxALEAAEIAWCegcgG1MFUVRQsih+HtjG0MdCRFMRYyyGxX5bm1puw5NdHBax+Nfiazz8/xrrvj9/EPGER41moZhVIiURI0mjhkKV09ndtvN//r3dF2jyQ04EuTIXnVjmrC23h6mB385QPVtcaS4lqBCiLWn/07WDnv9z6SJtON/7PNdRBVjReDSPAhpiXheWQAHbmVtDBfeoh1Vj2nGMo1f0KoEmQBJCKQQaDBFArG/augKNDBUAxM2SR/49tqus5FgQuA5KjQcBAjac0340Kkm3aR/Yc61xSjfm6+pTY1lfpsKJR+BJO6t2WO6NSc3E/5MjOoGAlNMdxpAjoUAXcuEuobAMNKmTZGOChImTWiGCUr5QfZk+7Zr0TxIKdRq0oawqraAWtKAeH8A/ADJIBxr3lPOfm0GAJKbKhqjPY5Eo+8h9AbrZB7p8IuIZUeKOLh9k7XsOzs9Zj6DEqjneWSBkGgD8Mui5+mTCYFiPEaDDl/ZOt4OfFewWH7yrT3YXAYbE8v4Z2gm+B6j2+NHAdaZtbV6ny937/E/1k77D3iOqZyK6x8fF3cePzn6JlWtJSM+xfXr7SN/gXWNrYm5jh6cf/IFEskQz+YczhBCEKXF1Lvr3OoOtg/BXocCEkn4qGzgFuFhZRtqlxatovemoGkkqe7Sw8/2T8In2ceazNBdVF5T3NGZzi7c0khBnl6wEVWp6iumbCwXr6QuH6Jm7i6mpuorpGAv6aIjncwl7VY2LqtooaE2ERBs7vQplVEUKU0siYQtLM1DfrHUp9rZk5HZNyO/05A2kPZzDrb2Mh0VxpnROY0Rw5c1BiU6p6nX+5h5S+rq20vJsPwbeWBzRyG99EWmJb+k2LHLm4TLmitXjwTrCeoZSkhBFo/TKx2nt0l3ATEfdSNV61rSQx5Snwm79p+nP3MurWQAgkDzn5mjNAEbdP3Wo+IFPXfIKvpX/vRirflWzaEK9BIJfbKd9hILrCMNHrDdizIQ6ExJAoNZcTkwdVesQucj1OASBEwaWIGlxAwpLikE2bRuUeny6aY1x/5lIkChLsigRIqXClClSogGzYswOhtqS7W3yMCOxYmFOS4mUMAeHKendCSWf0OYoVphMmJ0E8ftmzsJESBMrSDJl8lToUKIXabFXyJWkkipsmvvr/BRRIB1rs1D9khyoovs9AAA=) format('woff2');}
+
+</style>
+<pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1.3" fill="#000" opacity="0.3"/></pattern>
+</defs>
+<rect width="220" height="56" fill="#080808"/><rect x="0.5" y="0.5" width="219" height="55" fill="none" stroke="#262626"/><path d="M1 10 V1 H10 M210 55 H219 V46" stroke="#e5383b" stroke-width="2" fill="none"/><text x="110.0" y="34.5" font-family="AgMono, 'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace" font-size="16" fill="#ece8e1" text-anchor="middle" letter-spacing="3" xml:space="preserve">steam</text><rect width="220" height="56" fill="url(#scan)" pointer-events="none"/>
+</svg>
